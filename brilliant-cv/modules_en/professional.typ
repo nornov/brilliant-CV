@@ -4,18 +4,18 @@
 #cv-section("Work Experience")
 
 #cv-entry(
-  title: [Applied AI & Data Engineer, Cloud Platform],
+  title: [Data Engineer / Applied AI, Cloud Platform],
   society: [Daimler Truck AG],
   date: [02/2023 – Present],
   location: [Stuttgart, Germany],
   description: list(
-    [*Applied AI, prototype to production:* Took a retrieval-augmented (RAG) assistant from an early prototype through evaluation to a deployed service now used daily by 50+ engineers, and defined how we judged whether its answers were good enough to ship.],
-    [*Building tools with the people who use them:* Sit with Product and Finance, learn how they actually work, and turn their day-to-day analysis into small data-driven apps and canonical datasets they reach for directly.],
-    [*Applied ML in production:* Put anomaly-detection and time-series models into the ingestion layer so bad signals get caught before they reach downstream models.],
-    [*Engineering at scale:* Wrote fault-tolerant PySpark pipelines on a Databricks lakehouse for high-frequency fleet telemetry; retuning Spark cut cost by €470k/year.],
-    [*Talking to both rooms:* Present the same work to engineers and to non-technical decision-makers, and wrote the team's testing and review standards used to onboard new hires.],
+    [*Scalable ETL:* Built and maintained fault-tolerant PySpark pipelines on a Databricks lakehouse that ingest high-frequency fleet telemetry; retuning Spark and the storage layout cut compute cost by €470k a year.],
+    [*Reliable datasets for analytics and ML:* Turned raw structured and unstructured sources into the canonical datasets Product, Finance, and research teams query directly, and packaged the same data for downstream model training.],
+    [*EDA and data quality:* Explored raw telemetry with pandas and NumPy to find trends and anomalies, then moved those checks into the ingestion layer so faulty logs are caught before they reach any model.],
+    [*Data engineering that feeds AI:* Took a retrieval-augmented (RAG) assistant from prototype to a service 50+ engineers use daily, ingesting codebases into vector stores and setting the bar for when its answers were good enough to ship.],
+    [*SQL modeling and standards:* Designed database schemas and SQL transforms next to the analysts who use them, and wrote the testing and review standards new hires onboard against.],
   ),
-  tags: ("Applied AI / RAG", "Python", "Machine Learning", "Data Apps", "Analyst Collaboration", "Cloud"),
+  tags: ("Python", "SQL", "ETL", "PySpark", "EDA", "Data Modeling", "AI/ML"),
 )
 
 #cv-entry(

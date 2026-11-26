@@ -3,13 +3,13 @@
 
 #cv-section("Skills")
 
-- *Applied AI & ML:* RAG / LangChain, LLM evaluation, production ML systems, anomaly detection, time-series forecasting, scikit-learn
 - *Languages & Code:* Python (Expert), SQL, PySpark; production-grade code, testing, code review
-- *Data & Analysis:* pandas, NumPy, data modeling, canonical datasets, large-scale telemetry
-- *Data Visualization:* matplotlib, Power BI, Tableau
-- *Cloud & Deployment:* Microsoft Azure (certified), Palantir Foundry, Databricks, Delta Lake, Docker, CI/CD
-- *Working with Stakeholders:* embedded delivery with domain experts, workshops, communicating to engineers and executives
-- *Certifications:* Databricks GenAI, Databricks & Azure Data Engineer Associate
+- *ETL & Pipelines:* scalable ETL/ELT, Databricks, Delta Lake, data modeling, database schemas, data validation & quality
+- *Data & Analysis:* pandas, NumPy, exploratory data analysis, structured & unstructured data, relational databases (SQL), large-scale telemetry
+- *Applied AI & ML:* RAG / LangChain, LLM evaluation, scikit-learn, anomaly detection, time-series forecasting, production ML systems
+- *Cloud & Deployment:* Microsoft Azure (certified), Databricks, Docker, CI/CD, Palantir Foundry
+- *Tools & Environments:* Jupyter, VS Code, Git, matplotlib, Power BI
+- *Certifications:* Databricks & Azure Data Engineer Associate, Databricks GenAI
 
 #cv-section("Languages")
 - #box(width: 65pt)[*German*] *Full professional (C2)*

@@ -58,7 +58,7 @@ language = "de"
 
     # Decide if you want to inject keywords or not
     inject_keywords = true
-    injected_keywords_list = ["Research Engineer", "Applied AI", "Machine Learning", "Python", "SQL", "Data Visualization", "pandas", "NumPy", "Full-Stack Data Applications", "Production ML", "RAG", "Anomaly Detection", "Time-Series", "Cloud Deployment", "Stakeholder Collaboration", "Software Engineering", "Data-Driven Solutions"]
+    injected_keywords_list = ["Data Engineer", "Python", "SQL", "ETL", "ELT", "Data Pipelines", "Exploratory Data Analysis", "Pandas", "NumPy", "PySpark", "Data Modeling", "Database Schemas", "Relational Databases", "PostgreSQL", "MySQL", "Structured and Unstructured Data", "Data Quality", "scikit-learn", "Machine Learning", "AI/ML", "RAG", "Databricks", "Data Validation"]
 
 [personal]
     first_name = "Nursultan"
@@ -69,7 +69,7 @@ language = "de"
     [personal.info]
         phone = "+491774299129"
         email = "nursultan.ornov@gmail.com"
-        linkedin = "nursultan-ornov"
+        linkedin = "nursultanornov"
         location = "Stuttgart, Germany"
         
         # Linebreak example - adds a line break in header info
@@ -84,7 +84,7 @@ language = "de"
     letter_footer = "Anschreiben"
 
 [lang.en]
-    header_quote = "Applied AI & data engineer · production ML, RAG & data-driven apps · Python/SQL · turns domain workflows into tools people use daily"
+    header_quote = "Data Engineer · scalable ETL in Python & SQL · turns raw structured and unstructured data into reliable datasets for analytics and AI/ML"
     cv_footer = "Curriculum vitae"
     letter_footer = "Cover letter"
 

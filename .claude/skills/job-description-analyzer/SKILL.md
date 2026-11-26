@@ -41,6 +41,7 @@ Before generating the final output, use a `<thinking>` block to silently analyze
 4. Compare extracted requirements strictly against the user's known profile/resume. Note that the resume contains experience in both English and German, you must map the concepts appropriately regardless of language.
 5. Scan for Red Flags (e.g., "wear many hats", "competitive salary" with no bounds, "fast-paced").
 6. Calculate a realistic Match Score (0-100%). Dealbreakers (missing absolute requirements like specific degrees or clearances) cap the score at 50%.
+7. Determine the Expected Salary for the position (see `<salary_estimation>` guidelines). If the JD states a figure or range, use it. Otherwise, estimate a realistic gross annual range from role, seniority, location, and market, and mark it as an estimate.
    </step_2_analysis>
 
 <step_3_output_generation>
@@ -57,6 +58,7 @@ Generate the final report exactly following the format specified in `<output_for
 **Location:** [Location/Remote]
 **Estimated Match:** [XX]%
 **Application Language:** [English / Deutsch]
+**Expected Salary:** [Gross annual range in local currency, e.g., €70,000–€85,000 / year — mark "(stated)" if from JD or "(estimated)" if inferred]
 
 ---
 
@@ -100,6 +102,14 @@ Generate the final report exactly following the format specified in `<output_for
 
 ---
 
+## 💰 Expected Salary
+
+- **Range:** [Gross annual figure/range in local currency] `(stated | estimated)`
+- **Basis:** [If stated: quote the JD. If estimated: cite the drivers — role, seniority, location/market, and any comparable benchmarks used.]
+- **Your Target / Ask:** [Where in the range to anchor given the user's profile, e.g., "upper-mid of range given certifications and bilingual delivery"]
+
+---
+
 ## ✉️ Cover Letter Hooks
 
 1. **The Problem-Solver Hook:** "[Hook text addressing a specific challenge mentioned in the JD]"
@@ -135,4 +145,22 @@ Generate the final report exactly following the format specified in `<output_for
 
 - **Absolute dealbreakers (recommend DO NOT APPLY):** Required license/clearance missing, years of experience is 50%+ below requirement, required specific degree missing.
 - **Not dealbreakers (recommend APPLY):** Experience is 1-2 years below requirement, missing "preferred" tools, industry experience missing but transferable skills exist.
+
+<salary_estimation>
+
+### Determining Expected Salary
+
+Always produce an Expected Salary for the position. Follow this precedence:
+
+1. **Stated in JD:** If the posting lists a figure or range (or a legally required disclosure), use it verbatim and label `(stated)`.
+2. **Inferred:** If not stated, estimate a realistic **gross annual** range and label `(estimated)`. Base it on:
+   - **Role & seniority** (Junior / Mid / Senior / Lead) — anchor to the seniority the JD actually requires, not the title alone.
+   - **Location & market** — normalise to the country/city cost and pay norms (e.g., Germany, Switzerland, US remote). Convert to the local currency used in that market.
+   - **Company type** — startup vs. enterprise vs. consultancy shifts the range.
+   - **Comparable benchmarks** — reason from typical market bands for that role/region; if you use a web source, note it in the Basis.
+3. **Format:** Give a range (low–high), not a single number, in the market's currency and period (per year unless the market quotes per month/day). Keep the spread realistic (typically 15–25%).
+4. **Honesty:** Never present an estimate as a stated figure. If data is thin, widen the range and say so in the Basis.
+5. **Target/Ask:** Recommend where the user should anchor within the range given their verified profile (certifications, bilingual delivery, seniority), for negotiation.
+
+</salary_estimation>
   </analysis_guidelines>
