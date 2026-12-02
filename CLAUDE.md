@@ -6,6 +6,22 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Brilliant CV is a Typst package for creating modular, multilingual CVs and cover letters. It's published to the Typst Universe at `@preview/brilliant-cv`.
 
+## Writing style: ASD-STE100
+
+Write text for the user in ASD-STE100 Simplified Technical English. This includes chat answers, status reports, step lists, commit messages, issue and PR text, and documentation.
+
+- Write a procedural sentence (a step) in 20 words or fewer. Write a descriptive sentence in 25 words or fewer.
+- Use the active voice. Start a step with a verb in the imperative.
+- Write one instruction per sentence. Write one topic per paragraph.
+- Use simple, approved words. Use one word for one meaning.
+- Copy technical names exactly. Do not paraphrase them. Technical names include variables, functions, flags, commands, file paths, environment variables, error codes, and API fields.
+- Use the same rules when you write in a different language.
+- Do not change code, command output, quotations, or test fixtures.
+
+Do not use these rules for text that a reader sees as the user's own voice. Examples are comments posted on GitHub, social media posts, and blog posts. Uniform sentence rhythm makes this text look machine-written.
+
+Also do not use them for CV and cover letter content (`template/modules_*`, `brilliant-cv/modules_*`, letters). That text is the user's own voice.
+
 ## Development Commands
 
 All commands use `just` (task runner). Run `just` to see available commands.
